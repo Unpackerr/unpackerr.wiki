@@ -5,7 +5,14 @@ Lidarr, Prowlarr, Radarr, Readarr, Sonarr
 
 Unpackerr uses the `unknown` item flag when requesting the queue. 
 
-Recently, starr apps do show unknown items by default. However, your installation may have shown unknown items disabled. Go into each of your starr apps, navigate to the **Activity Queue**, click **Options** in the top right, and check the box to enable **Show Unknown Items**.
+Recently, starr apps do show unknown items by default. However, your installation may have shown unknown items disabled. 
+
+#### Do This
+
+1. Go into each of your starr apps
+1. Navigate to the **Activity Queue**
+1. Click **Options** in the top right
+1. Check the box to enable **Show Unknown Items**.
 
 ## What do I do with unknown items?
 
