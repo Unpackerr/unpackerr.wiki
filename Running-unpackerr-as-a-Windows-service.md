@@ -4,6 +4,8 @@ Download and configure unpackerr according to the instructions on the [main page
 
 Extract the [latest release of the Non-Sucking Service Manager](https://nssm.cc/download) into a folder like `C:\Program Files\nssm\`.
 
+From either the Control Panel or Start menu search bar, open the Advanced System Settings. From the `Advanced` tab, click `Environment Variables...`. Click the `New...` button under the `System variables` box. In the `Variable name:` field, enter `USEGUI` and in the `Variable value:` field, enter `false`. Click `Ok` three times to close all of the Advanced System Settings windows.
+
 On your desktop, create a new text file named `unpackerr.reg` and put the following in it:
 
 ```
