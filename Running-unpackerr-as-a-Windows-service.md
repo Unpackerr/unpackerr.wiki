@@ -1,4 +1,4 @@
-If you want unpackerr to run automatically upon Windows boot, without a user needing to be logged-on, follow the following instructions:
+If you want unpackerr to run automatically upon Windows boot, without a user needing to be logged-on, follow these instructions:
 
 Download and configure unpackerr according to the instructions on the [main page](https://github.com/davidnewhall/unpackerr). Make sure unpackerr runs without error messages in the logs before you continue. Once you've confirmed that unpackerr is properly configured, close it by right-clicking its ison in the taskbar and selecting `Quit`.
 
