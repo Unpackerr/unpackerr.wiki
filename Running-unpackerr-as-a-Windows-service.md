@@ -46,5 +46,5 @@ Scroll down to the service named `unpackerr-Service`. If it isn't in the list, y
 unpackerr will now start automatically whenever the Windows machine is booted up, without the need for a user to be logged on.
 
 Path configuration:
-Press `Windows-R` and open `regedit.exe`. Scroll down to the following registry key: Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\unpackerr-Service
+Press `Windows-R` and open `regedit.exe`. Scroll down to the following registry key: `Computer\HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\unpackerr-Service`
 Under that registry key, double-click the `ImagePath` value and enter the proper path to the nssm.exe that you extracted previously. Click `Ok` then close Regedit.
